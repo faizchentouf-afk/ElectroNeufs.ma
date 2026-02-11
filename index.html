@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ElectroNeuf.ma - Votre Expert en Électroménager au Maroc</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;700;900&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- WhatsApp Button -->
+    <a href="https://wa.me/212666943840" class="whatsapp-button" target="_blank">
+        <svg viewBox="0 0 32 32" width="28" height="28">
+            <path fill="white" d="M16 0c-8.837 0-16 7.163-16 16 0 2.825 0.737 5.607 2.137 8.048l-2.137 7.952 7.933-2.127c2.42 1.37 5.173 2.127 8.067 2.127 8.837 0 16-7.163 16-16s-7.163-16-16-16zM16 29.467c-2.482 0-4.908-0.646-7.07-1.87l-0.507-0.292-4.713 1.262 1.262-4.669-0.292-0.508c-1.207-2.100-1.847-4.507-1.847-6.924 0-7.435 6.050-13.485 13.485-13.485s13.485 6.050 13.485 13.485c0 7.435-6.050 13.485-13.485 13.485z"/>
+            <path fill="white" d="M23.274 19.573c-0.358-0.179-2.118-1.046-2.447-1.165s-0.567-0.179-0.806 0.179c-0.239 0.358-0.925 1.165-1.134 1.404s-0.418 0.269-0.776 0.090c-0.358-0.179-1.512-0.557-2.879-1.776-1.064-0.949-1.782-2.121-1.991-2.479s-0.022-0.551 0.157-0.730c0.161-0.161 0.358-0.418 0.537-0.627s0.239-0.358 0.358-0.597c0.119-0.239 0.060-0.448-0.030-0.627s-0.806-1.941-1.105-2.658c-0.291-0.697-0.585-0.602-0.806-0.614-0.209-0.012-0.448-0.015-0.687-0.015s-0.627 0.090-0.955 0.448c-0.328 0.358-1.254 1.225-1.254 2.986s1.284 3.463 1.463 3.702c0.179 0.239 2.513 3.844 6.090 5.390 0.851 0.368 1.515 0.588 2.033 0.753 0.854 0.271 1.632 0.233 2.247 0.141 0.686-0.102 2.118-0.866 2.417-1.702s0.299-1.553 0.209-1.702c-0.090-0.149-0.328-0.239-0.687-0.418z"/>
+        </svg>
+        <span>Chattez avec nous</span>
+    </a>
+
+    <!-- Top Banner -->
+    <div class="top-banner">
+        <span>🎉 Offre Spéciale Ramadan : Jusqu'à -40% sur une sélection de produits !</span>
+        <span>🚚 Livraison Gratuite</span>
+        <span>✅ Garantie Officielle</span>
+    </div>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="header-top">
+            <div class="container">
+                <div class="header-links">
+                    <a href="#showroom">📍 Showroom</a>
+                    <a href="#contact">📞 Contactez-nous</a>
+                    <a href="#livraison">🚚 Livraison offerte</a>
+                    <a href="#garantie">🛡️ Garantie incluse</a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="header-main">
+            <div class="container">
+                <div class="header-content">
+                    <div class="logo">
+                        <h1>ElectroNeuf.ma</h1>
+                    </div>
+                    
+                    <div class="search-bar">
+                        <input type="text" placeholder="Rechercher un produit, une marque...">
+                        <button type="submit">🔍</button>
+                    </div>
+
+                    <div class="header-actions">
+                        <a href="#compte" class="header-icon">
+                            <span class="icon">👤</span>
+                            <span class="text">Compte</span>
+                        </a>
+                        <a href="#panier" class="header-icon cart">
+                            <span class="icon">🛒</span>
+                            <span class="text">Panier</span>
+                            <span class="cart-count">0</span>
+                        </a>
+                    </div>
+                </div>
+
+                <nav class="main-nav">
+                    <a href="index.html" class="active">Accueil</a>
+                    <a href="#categories">Toutes les catégories</a>
+                    <a href="#nouveautes">Nouveautés</a>
+                    <a href="#promotions">Promotions</a>
+                    <a href="#marques">Nos Marques</a>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content Area -->
+    <div class="main-wrapper">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="sidebar-title">
+                <h3>📂 DÉCOUVREZ NOS CATÉGORIES</h3>
+            </div>
+            
+            <div class="category-menu">
+                <div class="category-item">
+                    <div class="category-header active">
+                        <span class="category-icon">❄️</span>
+                        <span class="category-name">Solutions de Froid</span>
+                        <span class="category-toggle">▼</span>
+                    </div>
+                    <div class="subcategory-list show">
+                        <a href="#">Tout afficher</a>
+                        <a href="refrigerateurs.html">Réfrigérateurs</a>
+                        <a href="refrigerateurs.html#side-by-side">Side by Side</a>
+                        <a href="refrigerateurs.html#combine">Combiné</a>
+                        <a href="refrigerateurs.html#duo">Duo</a>
+                        <a href="refrigerateurs.html#congelateurs">Congélateurs</a>
+                    </div>
+                </div>
+
+                <div class="category-item">
+                    <div class="category-header">
+                        <span class="category-icon">🌡️</span>
+                        <span class="category-name">Confort Climatique</span>
+                        <span class="category-toggle">▶</span>
+                    </div>
+                    <div class="subcategory-list">
+                        <a href="climatiseurs.html">Climatiseurs</a>
+                        <a href="climatiseurs.html#split">Splits Muraux</a>
+                        <a href="climatiseurs.html#mobile">Mobiles</a>
+                        <a href="climatiseurs.html#inverter">Inverter</a>
+                    </div>
+                </div>
+
+                <div class="category-item">
+                    <div class="category-header">
+                        <span class="category-icon">☕</span>
+                        <span class="category-name">Cuisson et Préparation</span>
+                        <span class="category-toggle">▶</span>
+                    </div>
+                    <div class="subcategory-list">
+                        <a href="#">Fours Encastrables</a>
+                        <a href="#">Tables de Cuisson</a>
+                        <a href="#">Micro-ondes</a>
+                        <a href="#">Robots Cuisine</a>
+                        <a href="#">Machines à Café</a>
+                    </div>
+                </div>
+
+                <div class="category-item">
+                    <div class="category-header">
+                        <span class="category-icon">👕</span>
+                        <span class="category-name">Solutions de Lavage</span>
+                        <span class="category-toggle">▶</span>
+                    </div>
+                    <div class="subcategory-list">
+                        <a href="machines-laver.html">Machines à Laver</a>
+                        <a href="machines-laver.html#hublot">Hublot</a>
+                        <a href="machines-laver.html#top">Top</a>
+                        <a href="#">Lave-Vaisselle</a>
+                        <a href="#">Sèche-Linge</a>
+                    </div>
+                </div>
+
+                <div class="category-item">
+                    <div class="category-header">
+                        <span class="category-icon">🧹</span>
+                        <span class="category-name">Solutions de Nettoyage</span>
+                        <span class="category-toggle">▶</span>
+                    </div>
+                    <div class="subcategory-list">
+                        <a href="#">Aspirateurs Balai</a>
+                        <a href="#">Aspirateurs Robot</a>
+                        <a href="#">Aspirateurs Traîneau</a>
+                        <a href="#">Nettoyeurs Vapeur</a>
+                    </div>
+                </div>
+
+                <div class="category-item">
+                    <div class="category-header">
+                        <span class="category-icon">🎮</span>
+                        <span class="category-name">Divertissement à Domicile</span>
+                        <span class="category-toggle">▶</span>
+                    </div>
+                    <div class="subcategory-list">
+                        <a href="televiseurs.html">Téléviseurs</a>
+                        <a href="televiseurs.html#oled">OLED</a>
+                        <a href="televiseurs.html#qled">QLED</a>
+                        <a href="televiseurs.html#4k">4K UHD</a>
+                        <a href="#">Barres de Son</a>
+                    </div>
+                </div>
+
+                <div class="category-item">
+                    <div class="category-header">
+                        <span class="category-icon">🍳</span>
+                        <span class="category-name">Petit Électroménager</span>
+                        <span class="category-toggle">▶</span>
+                    </div>
+                    <div class="subcategory-list">
+                        <a href="#">Bouilloires</a>
+                        <a href="#">Grille-Pain</a>
+                        <a href="#">Mixeurs</a>
+                        <a href="#">Friteuses</a>
+                        <a href="#">Fers à Repasser</a>
+                    </div>
+                </div>
+
+                <div class="category-item">
+                    <div class="category-header">
+                        <span class="category-icon">📦</span>
+                        <span class="category-name">Packs Essentiels</span>
+                        <span class="category-toggle">▶</span>
+                    </div>
+                    <div class="subcategory-list">
+                        <a href="#">Packs Cuisine</a>
+                        <a href="#">Packs Maison</a>
+                        <a href="#">Packs Premium</a>
+                    </div>
+                </div>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Hero Slider -->
+            <section class="hero-slider">
+                <div class="slide active">
+                    <div class="slide-content">
+                        <h2>Offres Ramadan Exceptionnelles</h2>
+                        <p>Jusqu'à -40% sur une sélection de produits premium</p>
+                        <a href="#promotions" class="btn btn-primary">Découvrir les offres</a>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Features -->
+            <section class="features-grid">
+                <div class="feature">
+                    <div class="feature-icon">🚚</div>
+                    <h4>Livraison Gratuite</h4>
+                    <p>Partout au Maroc</p>
+                </div>
+                <div class="feature">
+                    <div class="feature-icon">✅</div>
+                    <h4>Garantie Officielle</h4>
+                    <p>Tous nos produits</p>
+                </div>
+                <div class="feature">
+                    <div class="feature-icon">💳</div>
+                    <h4>Paiement Sécurisé</h4>
+                    <p>Plusieurs options</p>
+                </div>
+                <div class="feature">
+                    <div class="feature-icon">🛠️</div>
+                    <h4>SAV Professionnel</h4>
+                    <p>Réactif et efficace</p>
+                </div>
+            </section>
+
+            <!-- Category Cards -->
+            <section class="category-showcase">
+                <h2 class="section-title">Nos Univers Produits</h2>
+                <div class="category-cards">
+                    <a href="refrigerateurs.html" class="category-card blue">
+                        <div class="category-card-icon">❄️</div>
+                        <h3>Réfrigérateurs</h3>
+                        <p>Side by side, combinés, mini-frigo</p>
+                        <span class="card-arrow">→</span>
+                    </a>
+                    <a href="machines-laver.html" class="category-card green">
+                        <div class="category-card-icon">👕</div>
+                        <h3>Machines à Laver</h3>
+                        <p>Lave-linge, sèche-linge</p>
+                        <span class="card-arrow">→</span>
+                    </a>
+                    <a href="televiseurs.html" class="category-card purple">
+                        <div class="category-card-icon">📺</div>
+                        <h3>Téléviseurs</h3>
+                        <p>Smart TV, OLED, 4K</p>
+                        <span class="card-arrow">→</span>
+                    </a>
+                    <a href="climatiseurs.html" class="category-card orange">
+                        <div class="category-card-icon">❄️</div>
+                        <h3>Climatiseurs</h3>
+                        <p>Splits, mobiles, inverter</p>
+                        <span class="card-arrow">→</span>
+                    </a>
+                </div>
+            </section>
+
+            <!-- Brands -->
+            <section class="brands-section">
+                <h2 class="section-title">Nos Marques Partenaires</h2>
+                <div class="brands-grid">
+                    <div class="brand">SAMSUNG</div>
+                    <div class="brand">LG</div>
+                    <div class="brand">BOSCH</div>
+                    <div class="brand">HAIER</div>
+                    <div class="brand">CANDY</div>
+                    <div class="brand">TAURUS</div>
+                    <div class="brand">DYSON</div>
+                    <div class="brand">DELONGHI</div>
+                </div>
+            </section>
+
+            <!-- Featured Products -->
+            <section class="products-section">
+                <h2 class="section-title">Produits en Vedette</h2>
+                <div class="products-grid">
+                    <!-- Product items will be added here -->
+                    <div class="product-card">
+                        <div class="product-badge">-30%</div>
+                        <div class="product-image">
+                            <img src="https://via.placeholder.com/300x300/e8e8e8/666?text=Samsung+Réfrigérateur" alt="Samsung Réfrigérateur">
+                        </div>
+                        <div class="product-info">
+                            <div class="product-brand">Samsung</div>
+                            <h3 class="product-name">Réfrigérateur Side by Side 600L No Frost Inox</h3>
+                            <div class="product-price">
+                                <span class="price-current">12 999 MAD</span>
+                                <span class="price-old">18 499 MAD</span>
+                            </div>
+                            <button class="btn-add-cart">Ajouter au panier</button>
+                        </div>
+                    </div>
+
+                    <div class="product-card">
+                        <div class="product-badge nouveau">Nouveau</div>
+                        <div class="product-image">
+                            <img src="https://via.placeholder.com/300x300/e8e8e8/666?text=LG+Smart+TV" alt="LG Smart TV">
+                        </div>
+                        <div class="product-info">
+                            <div class="product-brand">LG</div>
+                            <h3 class="product-name">Smart TV OLED 65" 4K UHD Magic Remote AI</h3>
+                            <div class="product-price">
+                                <span class="price-current">18 999 MAD</span>
+                            </div>
+                            <button class="btn-add-cart">Ajouter au panier</button>
+                        </div>
+                    </div>
+
+                    <div class="product-card">
+                        <div class="product-badge">-25%</div>
+                        <div class="product-image">
+                            <img src="https://via.placeholder.com/300x300/e8e8e8/666?text=Bosch+Lave-linge" alt="Bosch Lave-linge">
+                        </div>
+                        <div class="product-info">
+                            <div class="product-brand">Bosch</div>
+                            <h3 class="product-name">Lave-linge 8kg 1400 tr/min EcoSilence A+++</h3>
+                            <div class="product-price">
+                                <span class="price-current">5 399 MAD</span>
+                                <span class="price-old">7 199 MAD</span>
+                            </div>
+                            <button class="btn-add-cart">Ajouter au panier</button>
+                        </div>
+                    </div>
+
+                    <div class="product-card">
+                        <div class="product-badge promo">Promo</div>
+                        <div class="product-image">
+                            <img src="https://via.placeholder.com/300x300/e8e8e8/666?text=DeLonghi+Expresso" alt="DeLonghi Machine Expresso">
+                        </div>
+                        <div class="product-info">
+                            <div class="product-brand">DeLonghi</div>
+                            <h3 class="product-name">Machine Expresso Automatique 15 bars</h3>
+                            <div class="product-price">
+                                <span class="price-current">2 199 MAD</span>
+                                <span class="price-old">2 999 MAD</span>
+                            </div>
+                            <button class="btn-add-cart">Ajouter au panier</button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-column">
+                    <h3>ElectroNeuf.ma</h3>
+                    <p>Votre référence en électroménager au Maroc. Produits neufs garantis, livraison rapide.</p>
+                    <div class="social-links">
+                        <a href="#">📱 Facebook</a>
+                        <a href="#">📷 Instagram</a>
+                        <a href="#">💬 WhatsApp</a>
+                    </div>
+                </div>
+                
+                <div class="footer-column">
+                    <h4>Liens utils</h4>
+                    <ul>
+                        <li><a href="#">Nouveautés</a></li>
+                        <li><a href="#">Promotions</a></li>
+                        <li><a href="#">Nos marques</a></li>
+                        <li><a href="#">Toutes les catégories</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h4>Nos services</h4>
+                    <ul>
+                        <li><a href="#">Mon compte</a></li>
+                        <li><a href="#">Financement & Crédit</a></li>
+                        <li><a href="#">Garantie & SAV</a></li>
+                        <li><a href="#">Livraison</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h4>Contact</h4>
+                    <ul>
+                        <li>📍 Casablanca, Maroc</li>
+                        <li>📞 +212 666-943-840</li>
+                        <li>📧 contact@electroneuf.ma</li>
+                        <li>🕒 Lun-Sam: 9h-19h</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2026 ElectroNeuf.ma - Tous droits réservés</p>
+                <div class="footer-links">
+                    <a href="#">Conditions de vente</a>
+                    <a href="#">Mentions légales</a>
+                    <a href="#">Politique de confidentialité</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
